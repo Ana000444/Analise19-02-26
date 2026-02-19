@@ -1,0 +1,105 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+/* Cabeçalho */
+header {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #007bff;
+    font-size: 1.5rem;
+    letter-spacing: -1px;
+}
+
+#botao-compartilhar {
+    font-size: 1.2rem;
+    color: #65676b;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+#botao-compartilhar:hover {
+    color: #007bff;
+}
+
+/* Conteúdo Principal */
+main {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Post Principal */
+.post {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+}
+
+.post p:nth-child(1) {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.post p:nth-child(2) {
+    font-size: 0.8rem;
+    color: #65676b;
+    margin-bottom: 15px;
+}
+
+.post p:nth-child(3) {
+    font-weight: bold;
+    color: #007bff;
+    border-top: 1px solid #e4e6eb;
+    padding-top: 10px;
+    cursor: pointer;
+}
+
+/* Comentários */
+.coment1, .coment2 {
+    background-color: #e4e6eb;
+    margin-left: 40px;
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 18px;
+    font-size: 0.9rem;
+    width: fit-content;
+    max-width: 80%;
+}
+
+.coment1 strong, .coment2 strong {
+    color: #050505;
+}
+
+/* Rodapé ou ícones extras */
+footer {
+    margin-top: 50px;
+    padding-bottom: 20px;
+    color: #65676b;
+    font-size: 0.8rem;
+}
